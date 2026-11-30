@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Palacio Systems · Demonstração grátis</title>
+  <meta name="description" content="Converse com um agente de IA da Palacio Systems e veja, em 1 minuto, como ele atenderia os clientes do seu negócio, 24 horas por dia.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Prévia do link (WhatsApp, Instagram, Facebook). Se o site mudar de endereço,
+       atualize o canonical, o og:url e o og:image (precisam ser endereços completos). -->
+  <link rel="canonical" href="https://luishpalacio.github.io/Palacio-Systems/demo/">
+  <meta property="og:url" content="https://luishpalacio.github.io/Palacio-Systems/demo/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Palacio Systems">
+  <meta property="og:title" content="Seja cliente do seu próprio negócio">
+  <meta property="og:description" content="Teste grátis: em 1 minuto, um agente de IA vira o atendente do seu negócio, e você conversa com ele como cliente.">
+  <meta property="og:image" content="https://luishpalacio.github.io/Palacio-Systems/demo/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/logo-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-etapa="0">
+  <div class="glow" aria-hidden="true"></div>
+
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Palacio Systems">
+        <img src="assets/img/logo-icon.svg" alt="" width="40" height="50">
+        <span class="brand-text" aria-hidden="true"><b>PALACIO</b><i>SYSTEMS</i></span>
+      </a>
+      <span class="kicker"><i class="dot" aria-hidden="true"></i>AGENTES DE IA</span>
+    </header>
+
+    <main class="layout">
+      <section class="intro" aria-labelledby="titulo">
+        <p class="eyebrow">DEMONSTRAÇÃO GRÁTIS</p>
+        <h1 id="titulo">Seja cliente do <span class="hl">seu próprio negócio.</span></h1>
+        <p class="lead">Converse com um agente de IA da Palacio. Em 1 minuto ele vira o atendente do seu negócio, e você testa, como cliente, o atendimento que ele faria 24 horas por dia.</p>
+        <ol class="steps">
+          <li><span class="n">01</span><strong>Escolha o seu ramo</strong></li>
+          <li><span class="n">02</span><strong>O agente vira o seu atendente</strong></li>
+          <li><span class="n">03</span><strong>Você testa como cliente</strong></li>
+        </ol>
+        <p class="direct">Prefere falar direto com a equipe? <a data-wa-direct href="https://wa.me/5511916140651">Chamar no WhatsApp →</a></p>
+      </section>
+
+      <section class="chat" aria-label="Conversa de demonstração">
+        <header class="chat-hd" id="chat-hd">
+          <div class="avatar" id="hd-avatar"><img src="assets/img/logo-icon.svg" alt="" width="24" height="30"></div>
+          <div class="who">
+            <strong id="hd-name">Palacio Systems</strong>
+            <span class="status"><i class="dot" aria-hidden="true"></i><span id="hd-status">agente de IA<span class="st-extra"> · online</span></span></span>
+          </div>
+          <span class="tag" id="hd-tag">DEMO</span>
+          <button class="sair" id="hd-sair" type="button" hidden aria-label="Encerrar o teste e ver o resultado">Encerrar <span aria-hidden="true">✕</span></button>
+        </header>
+
+        <div class="scroller" id="scroller">
+          <div class="log" id="log" role="log" aria-live="polite" aria-relevant="additions">
+            <div class="profile">
+              <img src="assets/img/logo-icon.svg" alt="" width="34" height="42">
+              <div class="profile-txt">
+                <h2>Palacio Systems</h2>
+                <p>Agentes de IA sob medida</p>
+                <p class="mono">DEMONSTRAÇÃO · 1 MINUTO</p>
+              </div>
+              <a class="profile-link" data-wa-direct href="https://wa.me/5511916140651">Falar com a equipe</a>
+            </div>
+
+            <div class="recap" role="group" aria-label="Conversa do nosso post no Instagram">
+              <p class="lbl">DO NOSSO POST · WHATSAPP · 23:47</p>
+              <p class="rb rb-in">Oi! Vocês têm horário amanhã de manhã?</p>
+              <p class="rb rb-out">Temos às 9h e às 10h30. Já deixo reservado no seu nome? ✓</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="chat-ft">
+          <div class="replies" id="replies" role="group" aria-label="Respostas rápidas"></div>
+          <form class="composer" id="composer" autocomplete="off">
+            <label class="sr-only" for="msg">Sua mensagem</label>
+            <input id="msg" type="text" placeholder="Escreva uma mensagem…" maxlength="160" enterkeyhint="send" autocomplete="off" autocapitalize="sentences">
+            <button type="submit" aria-label="Enviar mensagem">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <noscript><div class="noscript">Ative o JavaScript para testar a demonstração, ou <a href="https://wa.me/5511916140651">fale com a equipe no WhatsApp</a>.</div></noscript>
+
+  <script src="assets/js/roteiro.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
