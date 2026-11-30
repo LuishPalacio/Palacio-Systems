@@ -977,7 +977,7 @@ ol { margin: 0; padding: 0; list-style: none; }
 .phone img {
   width: 100%;
   height: auto;
-  aspect-ratio: 780 / 1688;
+  aspect-ratio: 540 / 1170;
   object-fit: cover;
   border-radius: 28px;
 }
