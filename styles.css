@@ -953,7 +953,7 @@ ol { margin: 0; padding: 0; list-style: none; }
 .browser img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1400 / 692;
+  aspect-ratio: 1440 / 712;
   object-fit: cover;
 }
 
@@ -977,7 +977,7 @@ ol { margin: 0; padding: 0; list-style: none; }
 .phone img {
   width: 100%;
   height: auto;
-  aspect-ratio: 717 / 1600;
+  aspect-ratio: 780 / 1688;
   object-fit: cover;
   border-radius: 28px;
 }
