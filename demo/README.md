@@ -11,7 +11,7 @@ Quem clica cai direto numa conversa:
 5. No fim, aparece o **resultado do teste** ("0 pessoas da equipe envolvidas") e o botão **Quero meu agente**, que abre o seu WhatsApp com uma mensagem já escrita, por exemplo:
    > Oi! Sou Luis. Fiz o teste do agente de IA no site da Palacio simulando o Studio Bella (salão) e quero um agente assim no meu negócio.
 
-É um site estático (HTML, CSS e JavaScript puro): não tem servidor, banco de dados nem custo por conversa. As respostas seguem um roteiro com dados de exemplo, e o próprio agente avisa isso no fim.
+É um site estático (HTML, CSS e JavaScript puro): não tem servidor, banco de dados nem custo por conversa. As respostas seguem um roteiro com dados de exemplo, e a conversa deixa claro desde o começo que é uma simulação: IA de verdade é o que vai no agente do cliente.
 
 ## Configuração
 

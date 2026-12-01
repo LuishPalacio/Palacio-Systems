@@ -125,7 +125,7 @@
     // o trecho .st-extra some em telas estreitas (ver style.css)
     H.status.innerHTML = st.typing ? 'digitando…'
       : st.mode === 'biz' ? 'online<span class="st-extra"> · responde na hora</span>'
-      : 'agente de IA<span class="st-extra"> · online</span>';
+      : 'simulação guiada<span class="st-extra"> · online</span>';
   }
   function setTyping(on) {
     st.typing = on;
@@ -334,7 +334,7 @@
     const dur = s >= 60 ? `${Math.floor(s / 60)} min ${pad(s % 60)} s` : `${s} s`;
     const card = el('div', 'card result');
     card.innerHTML = `
-      <div class="card-hd"><span>RESULTADO DO SEU TESTE</span><time>${hhmm()}</time></div>
+      <div class="card-hd"><span>RESULTADO DA SIMULAÇÃO</span><time>${hhmm()}</time></div>
       <dl>
         <div><dt>Negócio</dt><dd>${esc(st.nome)}</dd></div>
         <div><dt>Ramo</dt><dd>${esc(cap(SEG.rotulo))}</dd></div>

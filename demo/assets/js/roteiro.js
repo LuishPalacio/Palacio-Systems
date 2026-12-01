@@ -23,7 +23,7 @@ window.PALACIO_CONFIG = {
   /* Mensagem que já chega digitada no seu WhatsApp quando o visitante
      termina o teste. */
   mensagemFinal: (r) =>
-    `Oi! ${r.cliente ? `Sou ${r.cliente}. ` : ''}Fiz o teste do agente de IA no site da Palacio simulando ${r.negocio} e quero um agente assim no meu negócio.`,
+    `Oi! ${r.cliente ? `Sou ${r.cliente}. ` : ''}Fiz a simulação de atendimento no site da Palacio, com ${r.negocio}, e quero um agente de IA assim no meu negócio.`,
 
   /* Mensagem dos links "Falar com a equipe". */
   mensagemDireta: 'Oi! Vim pelo Instagram e quero saber mais sobre os agentes de IA da Palacio.',
@@ -46,8 +46,8 @@ window.PALACIO_CONFIG = {
     /* ---------------- Agente da Palacio (antes e depois do teste) ---------------- */
     abertura: [
       'Oi! 👋 Lembra dessa conversa do nosso post?',
-      'Quem respondeu às 23:47 fui eu, um agente de IA. Ninguém da equipe precisou acordar 😄',
-      'Agora quero te mostrar como eu atenderia os clientes do *seu* negócio. Leva 1 minuto. Qual é o seu ramo?',
+      'Esse é o atendimento que um agente de IA da Palacio faz: responde às 23:47 sem ninguém da equipe precisar acordar 😄',
+      'Aqui você vê isso numa *simulação*: eu viro o atendente de um negócio do seu ramo, com roteiro e dados de exemplo, e você testa como cliente. Leva 1 minuto. Qual é o seu ramo?',
     ],
     reperguntaRamo: 'E aí, qual é o seu ramo? Toca numa opção ali em cima ou escreve aqui 👇',
     ramoOutro: 'Massa! Me conta: qual é o seu ramo? Escreve aqui embaixo 👇',
@@ -58,11 +58,11 @@ window.PALACIO_CONFIG = {
       { re: /\b(quanto custa|preco|precos|valor|valores|plano|planos|mensalidade|investimento)\b/,
         fala: 'Os planos da Palacio são sob medida, e a equipe te mostra tudo na demonstração completa, que é grátis 😉' },
       { re: /\b(o que e isso|que e isso|como funciona|como assim|o que voce faz|quem e voce|quem e vc|nao entendi)\b/,
-        fala: 'Isso é uma demonstração: eu viro o atendente de um negócio do seu ramo, e você testa como se fosse cliente. Simples assim 😄' },
+        fala: 'Isso é uma simulação: eu sigo um roteiro com dados de exemplo e viro o atendente de um negócio do seu ramo, para você testar como se fosse cliente 😄' },
       { re: /\b(humano|humana|pessoa|atendente|falar com alguem|equipe|whatsapp|telefone|contato|ligar|ligacao)\b/,
         fala: 'Claro! É só tocar em *Falar com a equipe* que eu te levo pro WhatsApp 😉', link: true },
       { re: /\b(robo|bot|chatbot|ia|chatgpt|gpt|inteligencia artificial)\b/,
-        fala: 'Sou um agente de IA, sim 🤖 E o seu pode ser também, treinado com os dados do seu negócio.' },
+        fala: 'Aqui é uma simulação com roteiro, feita para você ver o atendimento na prática. O agente de verdade usa IA e é treinado com os dados do seu negócio 🤖' },
     ],
 
     /* ---------------- Falas gerais ---------------- */
@@ -80,7 +80,7 @@ window.PALACIO_CONFIG = {
       virando: 'Me dá 3 segundinhos que eu vou virar o atendente de vocês…',
       configurando: 'CONFIGURANDO O AGENTE',
       divisorCliente: 'AGORA VOCÊ É O CLIENTE',
-      dicaCliente: 'Escreva como se fosse um cliente, ou toque numa sugestão 👇',
+      dicaCliente: 'Simulação com dados de exemplo: escreva como se fosse um cliente, ou toque numa sugestão 👇',
       fimSimulacao: 'FIM DA SIMULAÇÃO',
       curtiu: 'E aí, curtiu? 😄',
       punchline: (hora, d) => {
@@ -92,7 +92,7 @@ window.PALACIO_CONFIG = {
         if (dia === 6 && h >= 13) return `Você fez esse teste num sábado à tarde, às ${hora}. Muito negócio já fechou, e quem manda mensagem fica sem resposta até segunda.`;
         return `Você fez esse teste às ${hora}, em horário comercial. Agora imagina 15 clientes chamando ao mesmo tempo: o agente responde todos na hora, sem fila.`;
       },
-      dadosExemplo: (b, s) => `Aqui eu usei dados de exemplo. O agente de verdade aprende ${s.aprende} ${b.de}, e atende direto no WhatsApp de vocês.`,
+      dadosExemplo: (b, s) => `Essa conversa foi uma simulação, com roteiro e dados de exemplo. O agente de verdade usa IA, aprende ${s.aprende} ${b.de} e atende direto no WhatsApp de vocês.`,
       convite: 'Quer ver isso funcionando com os dados do seu negócio? A demonstração completa é grátis 👇',
       novoTeste: 'NOVO TESTE',
       posTeste: 'Quer conversar com a nossa equipe? Toca em *Quero meu agente* que eu te levo pro WhatsApp 😉',
@@ -105,13 +105,13 @@ window.PALACIO_CONFIG = {
       maisAlgo: 'Posso ajudar em mais alguma coisa?',
       despedida: (b, s) => `Imagina${b.cli}! Qualquer coisa, é só chamar ${s.heart}`,
       pensar: 'Sem problema! Fica tudo salvo aqui na conversa. É só chamar quando quiser 😉',
-      robo: 'Sou um assistente virtual 🤖 Atendo na hora, a qualquer hora. E, se precisar, chamo alguém da equipe aqui mesmo.',
+      robo: 'Sou um assistente virtual 🤖 Nesta simulação eu sigo um roteiro; o agente de verdade usa IA, atende a qualquer hora e chama alguém da equipe quando precisa.',
       humano: 'Claro! Já chamei alguém da equipe pra continuar com você 🙋 Enquanto isso, posso adiantar alguma coisa?',
       humanoBastidores: ['Conversa transferida para a equipe', 'Resumo do atendimento enviado junto'],
       horario24h: 'Aqui no WhatsApp eu respondo 24h 😉',
       combinado: (s) => `Combinado! 😊 Me conta o que você precisa: ${s.ajuda}`,
-      fallback1: (s) => `Hmm, essa eu ainda não sei responder 😅 Nesta demonstração eu uso dados de exemplo; o agente de verdade aprende tudo sobre o seu negócio.\nQuer testar ${s.testar}?`,
-      fallback2: (s) => `Essa ficou fora do roteiro da demonstração 😅 Que tal testar ${s.testar}?`,
+      fallback1: (s) => `Essa ficou fora do roteiro desta simulação 😅 O agente de verdade usa IA e responde com os dados do seu negócio.\nQuer testar ${s.testar}?`,
+      fallback2: (s) => `Essa também ficou fora do roteiro da simulação 😅 Que tal testar ${s.testar}?`,
       soEsses: (sl) => `Nesse dia eu tenho só esses dois: ${sl[0]} ou ${sl[1]} 😊 Qual prefere?`,
       ocupado: (h, sl) => `Às ${h}h já está ocupado 😕 Tenho ${sl[0]} ou ${sl[1]}. Qual prefere?`,
       periodoTarde: (sl) => `À tarde eu tenho às ${sl[0]} e às ${sl[1]}. Qual prefere?`,
